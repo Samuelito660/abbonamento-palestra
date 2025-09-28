@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="palestra.php" method="get">
+
+        <label for="nome"><h3>Nome :</label>
+        <input type="text" name="nome">
+        <br>
+
+        <label for="eta">Eta' : </label>
+        <input type="number" name="eta"> 
+        <br>
+
+        <label for="pagamento">Tipo di pagamento : </label>
+        <select name="pagamento">
+                <option value="">--Pagamento--</option>
+                <option value="Mensile">Mensile</option>
+                <option value="Bimestrale">Bimestrale</option>
+                <option value="Trimestrale">Trimestrale</option>
+                <option value="Annuale">Annuale</option>
+            </select>
+        <br>
+        <br>
+
+        <button type="submit">Invia</button>
+
+
+
+    </form>
+</body>
+</html>
